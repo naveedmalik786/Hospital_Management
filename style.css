@@ -1,0 +1,21 @@
+#banner { position: relative; }
+#banner::before {
+  content: ""; position: absolute; inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+#banner .container { position: relative; z-index: 1; }
+.card-img-top { height: 280px; object-fit: cover; }
+html { scroll-behavior: smooth; }
+
+#banner { position: relative; }
+#banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+#banner .container { position: relative; z-index: 1; }
+
+.card-img-top { height: 280px; object-fit: cover; }
+
+.navbar-brand { color: #007bff !important; font-size: 1.25rem; }
